@@ -1,7 +1,3 @@
-# Lesson 1: First Commands
-
-***
-
 ## Open Command Prompt
 
 ![cmd opened with search bar](https://github.com/aubattalia/winCommandLineT/blob/master/pictures/OpenCmd.png)
